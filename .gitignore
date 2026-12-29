@@ -1,0 +1,12 @@
+# リポジトリ全体用（Unity固有の設定は DarkMaze/.gitignore にあります）
+
+# OS が作るファイル
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# エディター
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+

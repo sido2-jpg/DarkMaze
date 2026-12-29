@@ -1,0 +1,34 @@
+# 改行コードを Git 側で正規化（Windows / Mac 混在でも差分が汚れないように）
+* text=auto
+
+# コード
+*.cs        text diff=csharp
+*.shader    text
+*.hlsl      text
+*.json      text
+*.md        text
+
+# Unity の YAML アセット（シーン・プレハブなど）
+*.unity         text eol=lf
+*.prefab        text eol=lf
+*.asset         text eol=lf
+*.meta          text eol=lf
+*.mat           text eol=lf
+*.anim          text eol=lf
+*.controller    text eol=lf
+*.inputactions  text eol=lf
+*.scenetemplate text eol=lf
+
+# バイナリ（差分・改行変換をしない）
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.psd  binary
+*.aseprite binary
+*.ase  binary
+*.wav  binary
+*.mp3  binary
+*.ogg  binary
+*.ttf  binary
+*.otf  binary
+*.fbx  binary

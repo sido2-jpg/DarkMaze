@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83400884ae207f044a733b51063a90d0, type: 3}
+  m_Name: StageTable
+  m_EditorClassIdentifier: Assembly-CSharp::DarkMaze.StageTable
+  stages:
+  - seed: 101
+    size: 11
+    enemyCount: 1
+    visionItemCount: 2
+    lightItemCount: 1
+    cursedItemCount: 1
+    timeLimitSeconds: 60
+    enemySpeedMultiplier: 1
+  - seed: 202
+    size: 13
+    enemyCount: 2
+    visionItemCount: 2
+    lightItemCount: 1
+    cursedItemCount: 2
+    timeLimitSeconds: 60
+    enemySpeedMultiplier: 1
+  - seed: 303
+    size: 15
+    enemyCount: 3
+    visionItemCount: 2
+    lightItemCount: 2
+    cursedItemCount: 3
+    timeLimitSeconds: 70
+    enemySpeedMultiplier: 1.1
+  - seed: 404
+    size: 17
+    enemyCount: 4
+    visionItemCount: 2
+    lightItemCount: 2
+    cursedItemCount: 4
+    timeLimitSeconds: 80
+    enemySpeedMultiplier: 1.2
+  - seed: 505
+    size: 19
+    enemyCount: 5
+    visionItemCount: 2
+    lightItemCount: 2
+    cursedItemCount: 5
+    timeLimitSeconds: 90
+    enemySpeedMultiplier: 1.3

@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0fff50608e15504fae805b5429c81c7, type: 3}
+  m_Name: SoundSettings
+  m_EditorClassIdentifier: Assembly-CSharp::DarkMaze.SoundSettings
+  footsteps: []
+  ambient: {fileID: 0}
+  enemyBreath: {fileID: 0}
+  heartbeat: {fileID: 0}
+  visionItem: {fileID: 0}
+  lightItem: {fileID: 0}
+  cursedItem: {fileID: 0}
+  clear: {fileID: 0}
+  timeUp: {fileID: 0}
+  caught: {fileID: 0}
+  master: 1
+  ambientVolume: 0.35
+  footstepVolume: 0.45
+  enemyVolume: 0.9
+  heartbeatVolume: 0.8
+  effectVolume: 0.8
